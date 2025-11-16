@@ -1,0 +1,20 @@
+[
+  {
+    "player_name": "TestPlayer",
+    "score": 162,
+    "money_earned": 250.0,
+    "reputation": 95.0,
+    "deliveries_completed": 2,
+    "on_time_deliveries": 1,
+    "date": "2025-11-11 16:31:42"
+  },
+  {
+    "player_name": "TestPlayer",
+    "score": 162,
+    "money_earned": 250.0,
+    "reputation": 95.0,
+    "deliveries_completed": 2,
+    "on_time_deliveries": 1,
+    "date": "2025-11-12 12:54:06"
+  }
+]
